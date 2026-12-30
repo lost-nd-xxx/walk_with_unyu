@@ -6,7 +6,7 @@ thumbnail.png83eb2f42ab5c75a4f4eb9adaaf9d55desize=76545date=2026-09-19T14:31:
 ghost/master/descript.txt5a250ac96ca41b78d03581ddd9467fd4size=292date=2026-09-19T17:37:06
 ghost/master/icon.icof9d97e25b70b1d55cd1b6a813722bc65size=318date=2026-09-17T10:17:00
 ghost/master/system_config.txt3965602fadd8acb2ee46c0310704c3e1size=682date=2026-09-15T20:12:06
-ghost/master/yaya.dll6e2987893782299d5a402e346ec59b4bsize=2138112date=2026-10-05T13:56:28
+ghost/master/yaya.dll501a25f93c603e870f27d16fed93884csize=2248704date=2026-10-05T13:56:28
 ghost/master/yaya.txtc720df5cb99a1e84891b871c99a712absize=1993date=2026-09-15T20:12:06
 ghost/master/yaya_emerg.txtd9ee78e2068ff80d809325bd4fa8228bsize=1055date=2026-09-15T20:12:06
 ghost/master/dic/emerg/yaya_emerg_dic.dicafd0b1b5b1651c40b167a9a766b354fdsize=641date=2026-09-15T20:12:06
@@ -23,7 +23,7 @@ ghost/master/dic/system/_loading_order.txtd2a7d2ad20413596ee9aba0ebdb5543csize
 ghost/master/dic/system/yaya_base/_loading_order.txtaadba491ecf7e09348f724647d77afc0size=97date=2026-09-19T14:50:02
 ghost/master/dic/system/yaya_base/config.dicd07874f4b1ba03ba111df8f2fa3cd6dbsize=2592date=2026-09-15T20:12:06
 ghost/master/dic/system/yaya_base/optional.dicff4da728a656a8aa6a38939e654c51f2size=9953date=2026-09-15T20:12:06
-ghost/master/dic/system/yaya_base/shiori3.dic56c2102cd6c3f4aed75041f1205b1274size=65782date=2026-10-03T15:14:08
+ghost/master/dic/system/yaya_base/shiori3.dic6711aa1268d0909fd6593cf0369a5493size=71837date=2026-10-03T15:14:08
 ghost/master/sound/sound_end.wav6c35478ad98f9b181473744e25fe9793size=21073date=2026-10-05T23:27:52
 ghost/master/sound/sound_start.wav2ec87bb2da4a7076802d748801405fcfsize=21073date=2026-10-05T23:27:56
 shell/master/background_dark.png0e9495fd0b4ce098c20724600ee1ce51size=292153date=2026-09-19T16:24:06
